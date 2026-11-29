@@ -1,0 +1,17 @@
+[
+  {
+    "Author": "Codex",
+    "Name": "Guia de Pesca",
+    "InternalName": "GuiaDePesca",
+    "AssemblyVersion": "1.52.0.0",
+    "Description": "Guia de pesca para FFXIV com catálogo, favoritos e automação opcional de deslocamento, pesca com vara e pesca submarina.",
+    "Punchline": "Catálogo de peixes, favoritos e assistência de pesca.",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "LoadPriority": 0,
+    "CanUnloadAsync": false,
+    "RepoUrl": "https://github.com/leto22/GuiaDePesca",
+    "DownloadLinkInstall": "https://github.com/leto22/GuiaDePesca/releases/download/v1.52.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/leto22/GuiaDePesca/releases/download/v1.52.0/latest.zip"
+  }
+]
