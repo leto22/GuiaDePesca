@@ -3,7 +3,7 @@
     "Author": "Codex",
     "Name": "FisherTracker",
     "InternalName": "GuiaDePesca",
-    "AssemblyVersion": "1.69.0.0",
+    "AssemblyVersion": "1.85.0.0",
     "Description": "Guia de pesca para FFXIV com catálogo, favoritos e automação opcional de deslocamento, pesca com vara e pesca submarina.",
     "Punchline": "Catálogo de peixes, favoritos e assistência de pesca.",
     "ApplicableVersion": "any",
@@ -11,7 +11,7 @@
     "LoadPriority": 0,
     "CanUnloadAsync": false,
     "RepoUrl": "https://github.com/leto22/GuiaDePesca",
-    "DownloadLinkInstall": "https://github.com/leto22/GuiaDePesca/releases/download/v1.69.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/leto22/GuiaDePesca/releases/download/v1.69.0/latest.zip"
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/leto22/GuiaDePesca/refs/heads/main/dist/v1.85.0/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/leto22/GuiaDePesca/refs/heads/main/dist/v1.85.0/latest.zip"
   }
 ]
